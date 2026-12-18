@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,25&height=180&section=header&text=Anna%20Schmidt&fontSize=52&fontAlignY=38&desc=Desenvolvedora%20FullStack%20✦%20Apaixonada%20por%20tecnologia&descAlignY=58&descSize=16&fontColor=fff&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,25&height=180&section=header&text=Anna%20Schmidt&fontSize=52&fontAlignY=38&desc=Engenheira%20Software%20✦%20Apaixonada%20por%20tecnologia&descAlignY=58&descSize=16&fontColor=fff&animation=fadeIn" width="100%"/>
 
 <br/>
 
@@ -20,7 +20,7 @@
 
 ## ✦ Sobre mim
 
-Olá! Sou Anna Schmidt, tenho 22 anos e sou apaixonada por programação e criação de soluções que fazem a diferença. Estou em constante evolução — estudando, construindo projetos e aprimorando minhas habilidades nas tecnologias mais relevantes do mercado.
+Olá! Sou Anna Schmidt, tenho 22 anossou graduanda em ciencia da computacao UNP 7 periodo Estou em constante evolução — estudando, construindo projetos e aprimorando minhas habilidades nas tecnologias mais relevantes do mercado.
 
 Acredito que a tecnologia tem o poder de transformar o mundo, e quero fazer parte dessa transformação. 🌍
 
@@ -48,7 +48,7 @@ Acredito que a tecnologia tem o poder de transformar o mundo, e quero fazer part
 
 | Projeto | Descrição | Tecnologias | Link |
 |--------|-----------|-------------|------|
-| 🖼️ **Galeria Strata** | Consumo de APIs REST, estados complexos e requisições assíncronas com Next.js | `Next.js` `HTML` | [Ver →](https://projeto-strata-daniel-tapia.vercel.app/) |
+| 🖼️ **Petsys** | Consumo de APIs REST, estados complexos e requisições assíncronas com Python | `` `HTML` | [Ver →](https://petsysimport.vercel.app/) |
 | 🧠 **NeuroFocus** | App de produtividade e bem-estar com interface intuitiva para gestão de foco | `React` `CSS` | [Ver →](https://neurofocus.vercel.app/) |
 | 💎 **Landing Page Joias** | Landing page elegante e responsiva com foco em conversão e UX | `HTML` `CSS` `JS` | [Ver →](https://lading-page-joias.vercel.app/) |
 
